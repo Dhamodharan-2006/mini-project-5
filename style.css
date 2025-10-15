@@ -1,0 +1,12 @@
+.completed{
+    text-decoration: line-through;
+    color: #888;
+}
+body{
+    background-color: rgb(229, 250, 243);
+}
+.card-title{
+    color: #000;
+    text-decoration: underline;
+    font-weight: 700;
+}
